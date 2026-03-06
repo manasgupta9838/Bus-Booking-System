@@ -1,0 +1,4 @@
+CREATE DATABASE admindb;
+CREATE DATABASE inventorydb;
+CREATE DATABASE bookingdb;
+CREATE DATABASE paymentdb;
